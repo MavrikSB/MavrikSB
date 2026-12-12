@@ -1,0 +1,32 @@
+Here is a stylized README.md profile written from your perspective, highlighting your projects, experiments, and tech stack.
+README.md
+
+Hey there, I'm MavrikSB 👋
+
+"Developing random stuff that satisfies me, or the community."
+Welcome to my corner of GitHub! I'm an independent developer, tinkerer, and tech content creator (@mavrikstillbooting). Whether I'm building practical accessibility tools, pushing mobile hardware past its limits, or experimenting with 3D graphics, I love diving deep into how things work under the hood.
+
+Projects I work on
+
+• Sound To Haptics
+An open-source Android app powered by FFmpeg that converts audio files into .ogg-enabled haptic vibration tracks—built to help deaf and hard-of-hearing users experience music through touch.
+• Mobile OS & Hardware Tinkering
+Pushing Android devices to their absolute limits—from experimenting with Exynos architecture and EROFS partitions to wild software ports like getting iOS 16.5 booting on a Galaxy S24.
+
+
+Tools I use
+
+• Languages & Frameworks: Rust, WebAssembly, Python, Kotlin / Java (Android)
+• Environment & Hardware: Linux / WSL, Android Studio
+
+Find Me Elsewhere
+
+• YouTube: @MavrikSB
+• TikTok: @mavriksb
+Got a cool idea, found a bug, or just want to talk tech? Feel free to open an issue or check out my repos below!
+You can copy and paste this directly into your MavrikSB/MavrikSB profile repository's README.md file.
+If you'd like to customize this further, let me know:
+• Any specific repos you want featured with direct links
+• A different tone (more minimal, heavily badge-styled, or technical)
+• Your contact info or preferred social links to swap in
+I can update the layout to match your exact style.
