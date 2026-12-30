@@ -16,7 +16,7 @@ Open-source and decompiled fully of the original Vine 3.2.8 client for Android.
 ### Languages & Frameworks: 
 Rust, WebAssembly, Python, Kotlin / Java (Android)
 ### Apps I use:
-WSL, Android Studio, VS Code
+WSL, Android Studio, VS Code, Ghidra
 
 ## Find Me Elsewhere
 
